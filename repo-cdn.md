@@ -28,4 +28,6 @@ ls -1 dist | xargs -I % upx put dist/% coworkflow/%
 * http://repo-cdn.b0.upaiyun.com/logo/mvc-works.png
 * http://repo-cdn.b0.upaiyun.com/logo/tiye.jpg
 * http://repo-cdn.b0.upaiyun.com/favored-fonts/main.css
+* http://repo-cdn.b0.upaiyun.com/favored-fonts/hind.css
+* http://repo-cdn.b0.upaiyun.com/favored-fonts/josefin-sans.css
 * http://repo-cdn.b0.upaiyun.com/favored-fonts/ionioncs-2.0.1/cheatcheet.html
